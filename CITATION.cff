@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "BioSpark Microcell: Open Ethical Concept Release"
+authors:
+  - family-names: "Howson"
+    given-names: "Jonathan"
+date-released: "2026-01-01"
+version: "v1.0.0-open-ethical"
+license: "CC-BY-4.0-with-ethical-addendum"
+type: "software"
+abstract: >
+  The BioSpark Microcell is a conceptual bio-electrochemical micro-power platform
+  intended to explore alternatives to conventional lithium-based micro-energy
+  sources. It is designed as a compact, pocketable module that uses microbial or
+  bio-electrochemical processes to accumulate charge and drive low-power
+  electronic loads such as LEDs, simple sensors, and short-burst communication
+  events. This release places the core architectural idea into the open as prior
+  art under an ethical license, enabling research, education, and responsible
+  technological exploration while prohibiting harmful or oppressive uses.

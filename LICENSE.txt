@@ -1,0 +1,41 @@
+BioSpark Microcell – Open Ethical License (v1.0.0-open-ethical)
+Invented by: Jonathan Howson (2026)
+
+Base License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Summary: You are free to share and adapt this work for any purpose, including commercial, provided you give appropriate credit to the inventor, indicate if changes were made, and do not misrepresent the origin of the concept.
+
+Full CC BY 4.0 text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Ethical Addendum (No Harmful Use Clause)
+----------------------------------------
+In addition to the terms of CC BY 4.0, the following ethical conditions apply:
+
+1. Prohibited Uses
+   The BioSpark Microcell concept, designs, and derivative implementations may NOT be used for:
+   - Weapons systems or lethal platforms.
+   - Targeting, tracking, or coercive control of individuals or populations.
+   - Mass surveillance or systems whose primary purpose is the oppression, intimidation, or systemic discrimination of any group.
+   - Programs that violate internationally recognised human rights frameworks.
+
+2. Permitted Uses
+   The technology is intended primarily for:
+   - Scientific and educational research.
+   - Environmental sensing and sustainability projects.
+   - Humanitarian, medical, and disaster-response applications.
+   - Museum, outreach, and public engagement with science and technology.
+
+3. Interpretation
+   When in doubt, users should interpret this Ethical Addendum in favour of:
+   - Human dignity
+   - Reduction of harm
+   - Transparency and accountability
+
+Dedication
+----------
+"Dedicate to all evolutions of humanity, biological or otherwise."
+
+Attribution
+-----------
+When using or building upon this work, please include a notice substantially similar to:
+
+   "Based on the BioSpark Microcell concept, invented by Jonathan Howson (2026), released under CC BY 4.0 with an Ethical Addendum."

@@ -1,0 +1,3 @@
+v1.0.0-open-ethical
+Status: Open ethical concept release for public use, research, and adaptation.
+Inventor: Jonathan Howson (2026)
